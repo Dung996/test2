@@ -1,0 +1,23 @@
+/* reset */
+* {
+  margin: 0;
+  padding: 0;
+}
+ul {
+  list-style: none;
+}
+body {
+  color: #333;
+  font-family: Helvetica, sans-serif;
+  font-size: 14px;
+}
+
+/* layout */
+body {
+  background-image: url("./saffu-bmtg7lrCry4-unsplash.jpg");
+  background-repeat: no-repeat;
+  background-position: right top;
+  margin-right: 200px;
+  background-attachment: fixed;
+  background-size: 50%;
+}
